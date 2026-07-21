@@ -1,4 +1,4 @@
 # myfirst
 this is my first repository
 <br>
-author -Mrityunjay
+author -Mrityunjay Kumar
